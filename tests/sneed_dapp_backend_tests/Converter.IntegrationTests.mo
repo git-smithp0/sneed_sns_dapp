@@ -14,13 +14,13 @@ module {
 
     public func get_context() : T.ConverterContext {
 
-        let caller = Principal.fromText("aaaaa-aa");
+        let caller = Principal.fromText("2vxsx-fae");
         let account : T.Account = { 
-            owner = Principal.fromText("aaaaa-aa");
+            owner = Principal.fromText("2vxsx-fae");
             subaccount = null;
         };
         let converter : T.Account = { 
-            owner = Principal.fromText("aaaaa-aa");
+            owner = Principal.fromText("2vxsx-fae");
             subaccount = null;
         };
 
@@ -34,7 +34,7 @@ module {
         };
     };
 
-    public func test() : async ActorSpec.Group {
+    public func test(controller : Principal) : async ActorSpec.Group {
 
         let {
             assertTrue;
